@@ -1,0 +1,14 @@
+group cppclass;
+
+class(name, methods) ::= <<
+class <name>
+{
+public:
+   <methods; separator="\n">
+};
+>>
+
+method(returnType, name, args, isConst) ::= <<
+   <returnType> <name>(<args; separator=", ">)<if(isConst)> const<endif>;
+>>
+
